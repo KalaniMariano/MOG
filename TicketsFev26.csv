@@ -1,0 +1,93 @@
+Task ID,Created At,Completed At,Last Modified,Name,Section/Column,Assignee,Assignee Email,Start Date,Due Date,Tags,Notes,Projects,Parent task,Blocked By (Dependencies),Blocking (Dependencies),LOCALIZACIÓN,COUNTRIES,STATUS(IT),UBICACIÓN,CINES CO,HOSTNAME Player,CINES CA,SEVICENOW ID,CINES BRASIL,PROBLEMA,MOTIVO,Requestia,ORIGIN,MONITORES AFECTADOS,SLA
+1213274910257970,2026-02-15,,2026-02-18,INC20260203935,ESPERA/ESPERA,Service Desk Cinemark,sd@cinemark.com.br,,2026-02-16,,Não esta carregando a imagem os combos no roteiro,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,ESPERA,REGULAR,,BR0711DSCO02/ BR0711DSCO01,,,711 Tatuapé,Falta de Contenido,- No se cargó el contenido,TI Service Desk,,,LOW
+1213288683761580,2026-02-15,,2026-02-16,INC20260203922,ESPERA/ESPERA,Service Desk Cinemark,sd@cinemark.com.br,,2026-02-16,,,"SUPPORT,SUPORTE REQUESTIA",,,,LOBBY,BRASIL,ESPERA,,,BR0682ROD11,,,682 Cidade Jardim,Configuración y Instalación,- Cableado,TI Service Desk,,3,LOW
+1213288468938710,2026-02-15,,2026-02-18,INC20260203916,ESPERA/ESPERA,Service Desk Cinemark,sd@cinemark.com.br,,2026-02-16,,"Prezados,o valor dos combos não esta passando nos roteiros do snack,poderia verificar por gentileza imagem em anexo. segue o acesso das maquinas  1hy3dd4,  fhy3dd4   j8t4t64. seria o roteiro de preços.","SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,ESPERA,REGULAR,,BR2111DSCO02,,,2111 Betim,Falta de Contenido,- No se cargó el contenido,TI Service Desk,,3,LOW
+1213282886750530,2026-02-14,2026-02-14,2026-02-14,INC20260203758,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-15,,SOLICITO A RETIRADA DO COMBO STAR WARS QUE NAO TEMOS MAIS ESTE PRODUTO E NAO CONSEGUIMOS RETIRAR ESTE COMBO DO ROTEIRO.,"SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,ROTEIRO DO SB,,,704 Barra Sul,Salida de Combo Promocional,- Los combos agotaran antes del tiempo,MOG,,5,LOW
+1213281368695670,2026-02-14,2026-02-14,2026-02-16,INC20260203714,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-15,,"Roteiro está desconfigurado, foi realizado a a troca dos televisores, terá que ser feito a configuração dos roteiros, segue foto em anexo;","SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,BR0690TVD01,,,690 Boulevard Tatuapé,Configuración y Instalación,- Modificación de Layout,TI Service Desk,,6,LOW
+1213252578236180,2026-02-12,2026-02-12,2026-02-13,INC20260203279,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-13,,"AS PROMOÇÕES DE QUEIJO DUPLO E COBERTURA FINI BEIJO NÃO ESTÃO DISPONIVEIS PARA VENDA, PODE REMOVER A PROPAGANDA DAS TELAS LATERAIS DO LOBBY POR FAVOR.","SUPPORT,SUPORTE REQUESTIA",,,,LOBBY,BRASIL,FINALIZADO,REGULAR,,BR0688ROD03/ BR0688ROD04,,,688 Market Place,Salida de Combo Promocional,- Los combos agotaran antes del tiempo,MOG,,5,LOW
+1213251395919830,2026-02-12,2026-02-13,2026-02-18,INC20260203237,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-13,,Ajustar o conteúdo da saída 01 para as telas 09 a 12 do snack bar principal ( 2x2 ) posição de 1 a 4 Ajustar o conteúdo da saída 02 - para as telas do snack bar lateral ( 2x2) posição de 1 a 2,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,BR0723DSCO02 -  Ajuste conteúdo videowall para as telas 09 a 12 ( 2x2 ) e lateral.,,,723 Pátio Paulista,Configuración y Instalación,- Modificación de Layout,TI Service Desk,,6,LOW
+1213210359650300,2026-02-12,2026-02-13,2026-02-18,INC20260203236,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-13,,"Ajustar o conteúdo para 8 telas, input adicional instalado ( removido splitter que estava duplicando o sinal de 1 saída para as 12 telas).","SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,BR0723DSCO01 -  Ajuste conteúdo videowall para as telas 01 a 08 ( 2x2 ) Posição 01  a 04 por saída.,,,723 Pátio Paulista,Configuración y Instalación,- Modificación de Layout,TI Service Desk,,8,LOW
+1213176672885770,2026-02-12,2026-02-14,2026-02-18,sin poster próxima función,FINALIZADO/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-13,,"Solicito de su revision para este problema, el poster no se estaba presentando su poster el cual si estaba descargado 
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213176672885776
+
+
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213176672885774
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213176672885778
+
+
+","SUPPORT,SOPORTE CO",,,,BOLETERIA,COLOMBIA,FINALIZADO,REGULAR,2402 Unicentro Pereira,co2402dsbx01,,,,Falta de Contenido,- Sin conexion,,SUPPORT,1,LOW
+1213207889364960,2026-02-12,,2026-02-18,Franja dorada diferente entre 3 y 4 posters BX,ESPERA/ESPERA,Carlos Rocha,sou.carlos@outlook.com,,2026-02-13,,~Ajuste plug-in Postercase,"SUPPORT,SOPORTE CO",,,,,COLOMBIA,ESPERA,,791 Atlantis,,,,,Software,,,SUPPORT,1,LOW
+1213247253318540,2026-02-12,2026-02-12,2026-02-12,INC20260203126,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-13,,Boa tarde!  Por gentileza retirar a exibição da batata frita.  Estamos com ruptura total.,"SUPPORT,SUPORTE REQUESTIA",,,,LOBBY,BRASIL,FINALIZADO,REGULAR,,BR2137ROD35,,,2137 Itabuna,Salida de Combo Promocional,- Los combos agotaran antes del tiempo,MOG,,2,LOW
+1213246785943220,2026-02-12,2026-02-12,2026-02-12,INC20260203110,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-13,,"Boa tarde!  Peço a todos que por favor acessem e validem o Mac Addres da máquina, ela foi trocada mas o NVME foi mantido.  Acredito que precise ser feito algum ajuste do lado de vocês.  mas o player está funcionando no momento.","SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,BR0715ROD36 - Ajuste de MAC addres communique CPU foi trocada,,,715 Eldorado,Configuración y Instalación,- Alteración de MAC/Hostname,MOG,,2,LOW
+1213211959658580,2026-02-12,2026-02-12,2026-02-18,INC20260203103,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-13,,~Windows login ,"SUPPORT,SUPORTE REQUESTIA",,,,POSTERCASE,BRASIL,FINALIZADO,REGULAR,,BR2105ROD33,,,2105 Via Vale,,,MOG,,,LOW
+1213232644760720,2026-02-12,,2026-02-18,No aparece poster 2407,ESPERA/ESPERA,Carlos Rocha,sou.carlos@outlook.com,,2026-02-13,,~Plug-in Prices sem pôster,"SUPPORT,SOPORTE CO",,,,BOLETERIA,COLOMBIA,ESPERA,REGULAR,2407 Micentro,,,,,Falta de Contenido,,,SUPPORT,1,LOW
+1213224895987160,2026-02-11,2026-02-11,2026-02-11,INC20260202663,Asignadas recientemente/FINALIZADOS/FINALIZADO,Kalani Mariano,kalanimariano@gmail.com,,2026-02-12,,As Promoções de Queijo duplo e Fini beijo estão esgotado no cinema do 688 (Requeijão e Cobertura morango em ruptura na MB).,"SUPPORT,SUPORTE REQUESTIA",,,,LOBBY,BRASIL,FINALIZADO,REGULAR,,BR0688ROD36 e BR0688ROD35,,,688 Market Place,Salida de Combo Promocional,- Los combos agotaran antes del tiempo,MOG,,4,LOW
+1213223035345330,2026-02-10,2026-02-10,2026-02-12,INC20260202593,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-11,,As imagens das TVs não estão devidamente enquadradas.,"SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,BR0661TVD02,,,661 Capim Dourado,Configuración y Instalación,- Resolución,MOG,,,LOW
+1213207437881140,2026-02-09,2026-02-09,2026-02-18,INC20260202142,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-10,,~Barra de tarefas,"SUPPORT,SUPORTE REQUESTIA",,,,POSTERCASE,BRASIL,FINALIZADO,REGULAR,,BR0689DSPP04/ BR0689DSPP05,,,689 Jacareí,,,MOG,,2,LOW
+1213176542387580,2026-02-09,2026-02-09,2026-02-18,INC20260202067,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-10,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,BR0712TVD01 - BR0712ROD06,,,712 Colinas,,,,,,LOW
+1213183108350430,2026-02-08,2026-02-09,2026-02-09,INC20260201948,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-09,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,LOBBY,BRASIL,FINALIZADO,CARDAPIO,,,,,696 Center Vale,,,,,,LOW
+1213182624643870,2026-02-08,2026-02-09,2026-02-09,INC20260201893,Asignadas recientemente/FINALIZADOS/FINALIZADO,Kalani Mariano,kalanimariano@gmail.com,,2026-02-09,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,,,,2110 Tietê Plaza,,,,,,LOW
+1213175062640580,2026-02-08,2026-02-09,2026-02-09,INC20260201885,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-09,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,,,,711 Tatuapé,,,,,,LOW
+1213173170438180,2026-02-08,2026-02-18,2026-02-18,Videowall corrido,FINALIZADO/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-09,,~Sem descrição,"SUPPORT,SOPORTE CO",,,,,COLOMBIA,FINALIZADO,,797 Plaza Imperial,CO0797DSBX01,,INC0133358,,,,,SUPPORT,4,LOW
+1213173170438170,2026-02-08,,2026-02-17,Revisar sincronización video,ESPERA/ESPERA/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-09,,"Revisemos la sincronización del video 2416 si falta algo en la configuración
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213173170438176
+
+
+","SUPPORT,SOPORTE CO",,,,,COLOMBIA,ESPERA,,2416 Santa Marta,CO2416DSCO01,,INC0133356,,,- Sincronización,,SUPPORT,2,LOW
+1213172092117410,2026-02-07,2026-02-07,2026-02-07,INC20260201639,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-08,,~Barra de tarefas,"SUPPORT,SUPORTE REQUESTIA",,,,POSTERCASE,BRASIL,FINALIZADO,REGULAR,,BR0689POS,,,689 Jacareí,,,,,,LOW
+1213171297018330,2026-02-07,2026-02-09,2026-02-16,INC20260201619,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-08,,Não aparece os horários do filme.,"SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,BR0757TVD01,,,757 Osasco,Configuración y Instalación,- Cableado,TI Service Desk,,4,LOW
+1213160553265690,2026-02-06,2026-02-07,2026-02-09,INC20260201464,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-07,,o cardápio da semana do cinema está com a imagem cortada e não é possivel ler todas as informações,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,tv snack,,,2100 São Caetano,Configuración y Instalación,- Cableado,TI Service Desk,,2,LOW
+1213156447716560,2026-02-06,2026-02-12,2026-02-17,INC20260201414,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-07,,~Problema físico,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,0,,,687 Shopping D,Configuración y Instalación,,TI Service Desk,,,LOW
+1213155345994510,2026-02-06,2026-02-18,2026-02-18,Videowall 2414,FINALIZADO/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-07,,~Lock Resolution,"SUPPORT,SOPORTE CO",,,,,COLOMBIA,FINALIZADO,,2414 Pacific Mall,CO2414DSVW01,,INC0133262,,,,,SUPPORT,2,LOW
+1213100085947350,2026-02-06,2026-02-07,2026-02-09,Desincronización en promociones centrales,FINALIZADO/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-07,,"Buen dia,
+
+Favor su ayuda revisando este inconveniente en las pantallas centrales de la concesión principal. 
+
+Adjunto evidencia.
+
+Quedamos pendientes.
+
+Gracias.","SUPPORT,SOPORTE CO",,,,CONFITERIA,COLOMBIA,FINALIZADO,REGULAR,787 Megamall,CO0787DSCO01,,INC0133177,,Configuración y Instalación,- Configuración de Player,,SUPPORT,4,LOW
+1213143037925740,2026-02-05,2026-02-16,2026-02-18,No aparece imagen combo Megacombo,FINALIZADO/FINALIZADO,Carlos Rocha,sou.carlos@outlook.com,,,,~Stills não carregam,"SUPPORT,SOPORTE CA",,,,CONFITERIA,CENTRO AMERICA,FINALIZADO,,,,2207 Ceiba HN,INC0133208,,Falta de Contenido,,,,2,LOW
+1213138096069440,2026-02-05,2026-02-05,2026-02-05,INC20260200966,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-06,,~Código pôster alterado,"SUPPORT,SUPORTE REQUESTIA",,,,POSTERCASE,BRASIL,FINALIZADO,REGULAR,,BR0689DSPP03,,,689 Jacareí,,- Códigos distintos,MOG,,1,LOW
+1213136312432850,2026-02-05,2026-02-05,2026-02-18,No se ve el logo de censura proximamente,FINALIZADO/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,,,~Sem pasta app,"SUPPORT,SOPORTE CO",,,,PROXIMAMENTE,COLOMBIA,FINALIZADO,,787 Megamall,,,INC0133129,,Falta de Contenido,,,,1,LOW
+1213136311990420,2026-02-05,2026-02-06,2026-02-16,INC20260200944,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-06,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR2137ROD35,,,2137 Itabuna,,,TI Service Desk,,,LOW
+1213119970095890,2026-02-05,2026-02-05,2026-02-18,INC20260200941,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-06,,~Sem descriçao,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR2137DSKI01 BR2137DSCO01,,,2137 Itabuna,,,MOG,,3,LOW
+1213119969613590,2026-02-05,2026-02-06,2026-02-16,INC20260200940,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-06,,~Abertura incorreta,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR2137ROD35,,,2137 Itabuna,,,TI Service Desk,,,LOW
+1213135951284930,2026-02-05,2026-02-05,2026-02-05,INC20260200938,Asignadas recientemente/FINALIZADOS/FINALIZADO,Kalani Mariano,kalanimariano@gmail.com,,2026-02-06,,"~Windows login
+ ","SUPPORT,SUPORTE REQUESTIA",,,,POSTERCASE,BRASIL,FINALIZADO,REGULAR,,ROTEIRO XD,,,2105 Via Vale,,,,,1,LOW
+1213130857213700,2026-02-05,2026-02-05,2026-02-18,recorte menú 2402,FINALIZADO/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-05,,~Layout Smatmenu,"SUPPORT,SOPORTE CO",,,,,COLOMBIA,FINALIZADO,,"2412 Unicentro Palmira, 2402 Unicentro Pereira",,,INC0133123,,,,,SUPPORT,1,LOW
+1213129762915590,2026-02-04,2026-02-06,2026-02-09,INC20260200856,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-05,,"CPU foi invertida, com outra devido a problema físico, por favor instalar o Player.","SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,FINALIZADO,REGULAR,,BR0759DSBX01 - Instalação de player 10.104.52.102,,,759 Guarulhos,Configuración y Instalación,- Instalación de Player,TI Service Desk,,,LOW
+1213086616010800,2026-02-04,2026-02-06,2026-02-18,INC20260200817,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-05,,~Sem descrição,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR0687ROD03,,,687 Shopping D,,,TI Service Desk,,3,LOW
+1213125723687590,2026-02-04,2026-02-06,2026-02-09,No aparece imagen de Combos,FINALIZADO/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-05,,"bo2800co01
+
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213125723687605
+
+
+Revisar que error viene del api","SUPPORT,SOPORTE BO",,,,CONFITERIA,BOLIVIA,FINALIZADO,,,,,INC0133074,,Falta de Contenido,- No se cargó el contenido,,SUPPORT,,LOW
+1213127331457880,2026-02-04,2026-02-04,2026-02-04,INC20260200714,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-05,,"Boa tarde!  Precisamos por favor, mudar a configuração das letras, estão muito pequenas com as regras de meia entrada.  Cliente não consegue ler.","SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR2137ROD35,,,2137 Itabuna,Configuración y Instalación,- Plugin-Ajuste,MOG,,1,LOW
+1213125056444650,2026-02-04,2026-02-04,2026-02-18,No sale contenido de productos 2421,FINALIZADO/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-05,,"Hola, me podrían ayudar a verificar este problema? ver si el api viene bien o no?
+
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213125056444658
+
+
+viene asociado a https://app.asana.com/1/236740922122008/project/1202576941743464/task/1213100664989920?focus=true","SUPPORT,SOPORTE CO",,,,,COLOMBIA,FINALIZADO,,2421 Multiplaza,CO2421DSCO01,,,,Falta de Contenido,- API con problema,,SUPPORT,2,LOW
+1213105850761200,2026-02-03,2026-02-05,2026-02-18,INC20260200496,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-04,,~Erro Apollo,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,,,,2129 Foz do Iguaçu,,,TI Service Desk,,,LOW
+1213101335035380,2026-02-03,2026-02-03,2026-02-03,INC20260200331,Asignadas recientemente/FINALIZADOS/FINALIZADO,Kalani Mariano,kalanimariano@gmail.com,,2026-02-04,,"Bom dia!  Tivemos reforma no local, poderiam ajustar a resolução para full HD ?","SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,BR0712ROD06,,,712 Colinas,Configuración y Instalación,- Resolución,MOG,,1,LOW
+1213075859776300,2026-02-02,,2026-02-10,INC20260200195,ESPERA/ESPERA,Service Desk Cinemark,sd@cinemark.com.br,,2026-02-03,,"Roteiro não carrega duas telas,","SUPPORT,SUPORTE REQUESTIA",,,,BOLETERIA,BRASIL,ESPERA,REGULAR,,BR0704DSBX01,,,704 Barra Sul,Configuración y Instalación,- Cableado,TI Service Desk,,10,LOW
+1213090885504780,2026-02-02,2026-02-02,2026-02-18,INC20260200188,FINALIZADOS/FINALIZADO,Rute Tolaba,ruteespinoza@gmail.com,,2026-02-03,,~Chamado duplicado,"SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BR0689ROD28,,,689 Jacareí,,,MOG,,,LOW
+1213087763452200,2026-02-02,2026-02-04,2026-02-18,INC20260200151,FINALIZADOS/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-03,,~Erro Apollo,"SUPPORT,SUPORTE REQUESTIA",,,,CONFITERIA,BRASIL,FINALIZADO,REGULAR,,BR0688ROD35,,,688 Market Place,,,TI Service Desk,,10,LOW
+1213075107229510,2026-02-01,2026-02-04,2026-02-18,Videowall 2414 Lock resolution,FINALIZADO/FINALIZADO/Asignadas recientemente,Kalani Mariano,kalanimariano@gmail.com,,2026-02-02,,"Este problema se está presentando con frecuencia. Favor revisar logs
+
+
+https://app.asana.com/app/asana/-/get_asset?asset_id=1213075107229517
+
+
+","SUPPORT,SOPORTE CO",,,,,COLOMBIA,FINALIZADO,,2414 Pacific Mall,,,INC0132820,,Configuración y Instalación,- Cableado,,SUPPORT,2,LOW
+1213055950032230,2026-01-31,2026-02-07,2026-02-09,INC20260107179,FINALIZADOS/FINALIZADO,Raissa Costa,raissajcosta@gmail.com,,2026-02-01,,"Boa tarde! Na TV esquerda da bilheteria a imagem está com zoom, cortando assim um pedaço dela.","SUPPORT,SUPORTE REQUESTIA",,,,KIOSK,BRASIL,FINALIZADO,REGULAR,,BRPOS0689,,,689 Jacareí,Configuración y Instalación,- Cableado,TI Service Desk,,1,LOW
